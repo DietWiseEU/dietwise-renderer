@@ -1,6 +1,9 @@
 import { BrowserPool } from 'app/util/BrowserPool.js';
 import { Semaphore } from 'app/util/Semaphore.js';
 import { createApp } from 'app/app.js';
+import { timestampConsole } from 'app/util/timestampConsole.js';
+
+timestampConsole();
 
 const port = Number(process.env.PORT ?? 3000);
 const browserCount = Number(process.env.BROWSER_COUNT ?? 2); // Chromium processes
